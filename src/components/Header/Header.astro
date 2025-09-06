@@ -1,0 +1,63 @@
+---
+import "./header.css";
+
+const navItems = [
+  { name: "Home", href: "#hero" },
+  { name: "About", href: "#about" },
+  { name: "Projects", href: "#projects" },
+  { name: "Contact", href: "#contact" },
+];
+---
+
+<header class="header">
+  <div class="nav-container">
+    <a href="/" class="logo">Edgardo Polo</a>
+
+    <nav class="nav-desktop">
+      {
+        navItems.map((item) => (
+          <a href={item.href} class="nav-link">
+            {item.name}
+          </a>
+        ))
+      }
+    </nav>
+
+    <button id="menuButton" class="menu-button" aria-label="Abrir menú"
+      >☰</button
+    >
+  </div>
+
+  <div id="mobileMenu" class="mobile-menu hidden">
+    <button id="closeMenu" class="close-button" aria-label="Cerrar menú"
+      >✕</button
+    >
+    {
+      navItems.map((item) => (
+        <a href={item.href} class="mobile-link">
+          {item.name}
+        </a>
+      ))
+    }
+  </div>
+</header>
+
+<script>
+  const menuButton = document.getElementById("menuButton");
+  const closeMenu = document.getElementById("closeMenu");
+  const mobileMenu = document.getElementById("mobileMenu");
+
+  menuButton?.addEventListener("click", () => {
+    mobileMenu?.classList.remove("hidden");
+  });
+
+  closeMenu?.addEventListener("click", () => {
+    mobileMenu?.classList.add("hidden");
+  });
+
+  mobileMenu?.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      mobileMenu.classList.add("hidden");
+    });
+  });
+</script>

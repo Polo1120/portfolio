@@ -1,0 +1,179 @@
+
+.showcase-section {
+  position: relative;
+  width: 100%;
+  color: white;
+}
+
+.showcase-background {
+  position: absolute;
+  inset: 0;
+  opacity: 0.1;
+  pointer-events: none;
+  background: black;
+}
+
+.showcase-container {
+  position: relative;
+}
+
+.showcase-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  color: var(--text-primary);
+}
+
+.showcase-description {
+  max-width: 800px;
+  margin: 0 auto 2.5rem auto;
+  text-align: center;
+  color: #d1d5db;
+}
+
+.showcase-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.tab-button {
+  padding: 0.5rem 1.25rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  background-color: var(--color-primary);
+  color: #f3f4f6;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.tab-button:hover {
+  background-color: var(--color-accent);
+  color: #fff;
+}
+
+.tab-button.active {
+  background-color: var(--color-accent);
+  color: white;
+}
+
+.showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.showcase-card {
+  background-color: var(--color-dark );
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.showcase-card:hover {
+  transform: scale(1.015);
+  box-shadow: 0 8px 12px rgba(0,0,0,0.5);
+}
+
+.card-image {
+  width: 100%;
+  height: 12rem;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.card-description {
+  font-size: 0.875rem;
+  color: #9ca3af;
+}
+
+.card-links {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.card-link {
+  font-size: 0.875rem;
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+.card-link:hover {
+  text-decoration: underline;
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1.5rem;
+}
+
+.tech-card {
+  background-color: var(--color-dark);
+  border-radius: 1rem;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tech-card:hover {
+  transform: scale(1.015);
+  box-shadow: 0 8px 12px rgba(0,0,0,0.5);
+}
+
+.tech-icon {
+  width: 4rem;
+  height: 4rem;
+}
+
+.tech-name {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.show-more {
+  margin-top: 2.5rem;
+  text-align: center;
+}
+
+.show-more-button {
+  padding: 0.5rem 1.5rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.show-more-button:hover {
+  background-color: var(--color-accent);
+}

@@ -1,0 +1,7 @@
+.section-title-about{
+    color: var(--text-primary);
+}
+
+.about-text{
+    color: var(--text-secondary);
+}

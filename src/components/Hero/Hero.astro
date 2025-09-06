@@ -1,0 +1,64 @@
+---
+import { Image } from "astro:assets";
+import profile from "../../assets/profile.jpg";
+import "./hero.css";
+---
+
+<section id="hero" class="hero">
+  <div class="hero-content">
+    <h1 class="hero-title">
+      <span class="highlight">Edgardo Polo</span>
+    </h1>
+
+    <p class="hero-text">
+      I am a front-end web developer with experience in React, Node.js and
+      databases. I am passionate about creating modern and efficient web
+      applications.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#projects" class="btn project btn-primary">Projects</a>
+      <a href="#contact" class="btn contact btn-secondary">Contact Me</a>
+      <a href="#about" class="btn about btn-secondary">About Me</a>
+    </div>
+
+    <div class="hero-socials">
+      <a
+        href="https://github.com/Polo1120"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="social-link"
+        aria-label="GitHub"
+      >
+        <i class="fab fa-github"></i>
+      </a>
+      <a
+        href="https://www.linkedin.com/in/edgardo-polo-296334270"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="social-link"
+        aria-label="LinkedIn"
+      >
+        <i class="fab fa-linkedin"></i>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <a
+      href="https://www.linkedin.com/in/edgardo-polo-296334270"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <Image
+        class="profile-pic"
+        loading="eager"
+        decoding="async"
+        src={profile}
+        alt="Edgardo Polo"
+        sizes="(max-width: 768px) 100vw, 400px"
+        class="profile-pic"
+      />
+    </a>
+  </div>
+</section>
